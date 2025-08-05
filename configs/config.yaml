@@ -1,0 +1,43 @@
+ecu:
+  name: DemoECU
+  address: 0x7E0
+  response_address: 0x7E8
+
+uds_tests:
+  - name: UDS_SessionControl
+    service: DiagnosticSessionControl
+    subfunctions: [0x01, 0x02, 0x03]  # Default, Programming, Extended
+  - name: UDS_ECUReset
+    service: ECUReset
+    subfunctions: [0x01, 0x02]  # Hard, KeyOffOn
+  - name: UDS_SecurityAccess
+    service: SecurityAccess
+    levels: [0x01, 0x03]  # RequestSeed, SendKey
+  - name: UDS_CommunicationControl
+    service: CommunicationControl
+    subfunctions: [0x00, 0x01]
+  - name: UDS_TesterPresent
+    service: TesterPresent
+    subfunction: 0x00
+  - name: UDS_ReadDataByIdentifier
+    service: ReadDataByIdentifier
+    dids: [0xF190, 0xF187]
+  - name: UDS_ReadMemoryByAddress
+    service: ReadMemoryByAddress
+    address: 0x1000
+    size: 4
+  - name: UDS_ClearDiagnosticInformation
+    service: ClearDiagnosticInformation
+    group: 0xFFFFFF
+  - name: UDS_ReadDTCInformation
+    service: ReadDTCInformation
+    subfunctions: [0x01, 0x02]
+  - name: UDS_InputOutputControlByIdentifier
+    service: InputOutputControlByIdentifier
+    did: 0xF190
+    control: 0x01
+  - name: UDS_RoutineControl
+    service: RoutineControl
+    subfunctions: [0x01, 0x02]
+    routine_id: 0xFF00
+    routine_data: "0102"

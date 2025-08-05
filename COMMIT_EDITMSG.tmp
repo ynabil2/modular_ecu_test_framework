@@ -1,0 +1,17 @@
+feat: Enhance ECU simulator and GUI for improved testing
+
+This commit introduces significant enhancements to the ECU simulator and the test GUI:
+
+- **ECU Simulator:**
+    - Made session-aware, correctly handling `DiagnosticSessionControl` transitions.
+    - Implemented negative response codes (NRCs) for session-dependent services (e.g., `WriteDataByIdentifier` in wrong session).
+- **UDS Plugin:**
+    - Improved parsing and reporting of UDS negative responses for all services.
+- **Test GUI:**
+    - Dynamically lists and runs tests from both `config.yaml` and `pytest` test files.
+    - Added an "Unselect All" button for easier test selection.
+- **Test Infrastructure:**
+    - Corrected import paths in `pytest` test files (`CANBus` to `CANInterface`).
+    - Configured `pytest.ini` and added `conftest.py` for proper test discovery and module imports.
+- **Documentation:**
+    - Updated `README.md` with comprehensive details on features, usage, and project structure.

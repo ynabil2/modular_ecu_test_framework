@@ -1,0 +1,100 @@
+INFO:root:Initialized in-memory CAN interface (queue-based)
+INFO:root:ECU Simulator started.
+INFO:root:Sent CAN message: CANMessage(id=0x7E0, data=1001, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E0, data=1001, ext=False)
+INFO:root:Sent CAN message: CANMessage(id=0x7E8, data=5001003201f40000, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E8, data=5001003201f40000, ext=False)
+INFO:root:Test UDS_SessionControl: {'service': 'DiagnosticSessionControl', 'success': True, 'response': 'DiagnosticSessionControl response: 5001003201f40000'}
+INFO:root:Sent CAN message: CANMessage(id=0x7E0, data=1101, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E0, data=1101, ext=False)
+INFO:root:Sent CAN message: CANMessage(id=0x7E8, data=5101, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E8, data=5101, ext=False)
+INFO:root:Test UDS_ECUReset: {'service': 'ECUReset', 'success': True, 'response': 'ECUReset response: 5101'}
+INFO:root:Sent CAN message: CANMessage(id=0x7E0, data=2701, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E0, data=2701, ext=False)
+INFO:root:Sent CAN message: CANMessage(id=0x7E8, data=67011234, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E8, data=67011234, ext=False)
+INFO:root:Test UDS_SecurityAccess: {'service': 'SecurityAccess', 'success': True, 'response': 'SecurityAccess response: 67011234'}
+INFO:root:Sent CAN message: CANMessage(id=0x7E0, data=280003, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E0, data=280003, ext=False)
+INFO:root:Sent CAN message: CANMessage(id=0x7E8, data=6800, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E8, data=6800, ext=False)
+INFO:root:Test UDS_CommunicationControl: {'service': 'CommunicationControl', 'success': True, 'response': 'CommunicationControl response: 6800'}
+INFO:root:Sent CAN message: CANMessage(id=0x7E0, data=3e00, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E0, data=3e00, ext=False)
+INFO:root:Sent CAN message: CANMessage(id=0x7E8, data=7e00, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E8, data=7e00, ext=False)
+INFO:root:Test UDS_TesterPresent: {'service': 'TesterPresent', 'success': True, 'response': 'TesterPresent response: 7e00'}
+INFO:root:Sent CAN message: CANMessage(id=0x7E0, data=22f190, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E0, data=22f190, ext=False)
+INFO:root:Sent CAN message: CANMessage(id=0x7E8, data=62f19056494e31323334, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E8, data=62f19056494e31323334, ext=False)
+INFO:root:Test UDS_ReadDataByIdentifier: {'service': 'ReadDataByIdentifier', 'success': True, 'response': 'ReadDataByIdentifier response: 62f19056494e31323334'}
+INFO:root:Sent CAN message: CANMessage(id=0x7E0, data=230000100004, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E0, data=230000100004, ext=False)
+INFO:root:Sent CAN message: CANMessage(id=0x7E8, data=63deadbeef, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E8, data=63deadbeef, ext=False)
+INFO:root:Test UDS_ReadMemoryByAddress: {'service': 'ReadMemoryByAddress', 'success': True, 'response': 'ReadMemoryByAddress response: 63deadbeef'}
+INFO:root:Sent CAN message: CANMessage(id=0x7E0, data=2ef190deadbeef, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E0, data=2ef190deadbeef, ext=False)
+INFO:root:Sent CAN message: CANMessage(id=0x7E8, data=7f2e7f, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E8, data=7f2e7f, ext=False)
+INFO:root:Test UDS_WriteDataByIdentifier: {'service': 'WriteDataByIdentifier', 'success': False, 'response': 'Negative Response: 7f2e7f'}
+INFO:root:Sent CAN message: CANMessage(id=0x7E0, data=14ffffff, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E0, data=14ffffff, ext=False)
+INFO:root:Sent CAN message: CANMessage(id=0x7E8, data=54, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E8, data=54, ext=False)
+INFO:root:Test UDS_ClearDiagnosticInformation: {'service': 'ClearDiagnosticInformation', 'success': True, 'response': 'ClearDiagnosticInformation response: 54'}
+INFO:root:Sent CAN message: CANMessage(id=0x7E0, data=1902ff, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E0, data=1902ff, ext=False)
+INFO:root:Sent CAN message: CANMessage(id=0x7E8, data=59020000, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E8, data=59020000, ext=False)
+INFO:root:Test UDS_ReadDTCInformation: {'service': 'ReadDTCInformation', 'success': True, 'response': 'ReadDTCInformation response: 59020000'}
+INFO:root:Sent CAN message: CANMessage(id=0x7E0, data=2ff19003, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E0, data=2ff19003, ext=False)
+INFO:root:Sent CAN message: CANMessage(id=0x7E8, data=6ff190, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E8, data=6ff190, ext=False)
+INFO:root:Test UDS_InputOutputControlByIdentifier: {'service': 'InputOutputControlByIdentifier', 'success': True, 'response': 'InputOutputControlByIdentifier response: 6ff190'}
+INFO:root:Sent CAN message: CANMessage(id=0x7E0, data=3101ff00, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E0, data=3101ff00, ext=False)
+INFO:root:Sent CAN message: CANMessage(id=0x7E8, data=7101ff00, ext=False)
+INFO:root:Received CAN message: CANMessage(id=0x7E8, data=7101ff00, ext=False)
+INFO:root:Test UDS_RoutineControl: {'service': 'RoutineControl', 'success': True, 'response': 'RoutineControl response: 7101ff00'}
+INFO:root:Report saved to C:\workinprog\modular_ecu_test_framework\reports\test_report.json
+INFO:root:Markdown report saved to C:\workinprog\modular_ecu_test_framework\reports\test_report.md
+[UDSPlugin] Sending: CANMessage: id=0x7E0, data=1001, ext=False
+[UDSPlugin] Received: CANMessage: id=0x7E8, data=5001003201f40000, ext=False
+[UDSPlugin] Sending: CANMessage: id=0x7E0, data=1101, ext=False
+[UDSPlugin] Received: CANMessage: id=0x7E8, data=5101, ext=False
+[UDSPlugin] Sending: CANMessage: id=0x7E0, data=2701, ext=False
+[UDSPlugin] Received: CANMessage: id=0x7E8, data=67011234, ext=False
+[UDSPlugin] Sending: CANMessage: id=0x7E0, data=280003, ext=False
+[UDSPlugin] Received: CANMessage: id=0x7E8, data=6800, ext=False
+[UDSPlugin] Sending: CANMessage: id=0x7E0, data=3e00, ext=False
+[UDSPlugin] Received: CANMessage: id=0x7E8, data=7e00, ext=False
+[UDSPlugin] Sending: CANMessage: id=0x7E0, data=22f190, ext=False
+[UDSPlugin] Received: CANMessage: id=0x7E8, data=62f19056494e31323334, ext=False
+[UDSPlugin] Sending: CANMessage: id=0x7E0, data=230000100004, ext=False
+[UDSPlugin] Received: CANMessage: id=0x7E8, data=63deadbeef, ext=False
+[UDSPlugin] Sending: CANMessage: id=0x7E0, data=2ef190deadbeef, ext=False
+[UDSPlugin] Received: CANMessage: id=0x7E8, data=7f2e7f, ext=False
+[UDSPlugin] Sending: CANMessage: id=0x7E0, data=14ffffff, ext=False
+[UDSPlugin] Received: CANMessage: id=0x7E8, data=54, ext=False
+[UDSPlugin] Sending: CANMessage: id=0x7E0, data=1902ff, ext=False
+[UDSPlugin] Received: CANMessage: id=0x7E8, data=59020000, ext=False
+[UDSPlugin] Sending: CANMessage: id=0x7E0, data=2ff19003, ext=False
+[UDSPlugin] Received: CANMessage: id=0x7E8, data=6ff190, ext=False
+[UDSPlugin] Sending: CANMessage: id=0x7E0, data=3101ff00, ext=False
+[UDSPlugin] Received: CANMessage: id=0x7E8, data=7101ff00, ext=False
+Test report saved to C:\workinprog\modular_ecu_test_framework\reports\test_report.json
+============================= test session starts =============================
+platform win32 -- Python 3.13.5, pytest-8.4.1, pluggy-1.6.0
+rootdir: C:\workinprog\modular_ecu_test_framework
+configfile: pytest.ini
+testpaths: tests
+collected 13 items / 2 deselected / 11 selected
+
+tests\test_uds_expanded.py ...........                                   [100%]
+
+- generated xml file: C:\workinprog\modular_ecu_test_framework\pytest_junit.xml -
+====================== 11 passed, 2 deselected in 0.47s =======================

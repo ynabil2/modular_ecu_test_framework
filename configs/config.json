@@ -1,0 +1,5 @@
+{
+  "ecu_type": "BodyControlModule",
+  "can_interface": "CAN0",
+  "test_cases": ["can_tp", "uds_diagnostic", "extended_id"]
+}

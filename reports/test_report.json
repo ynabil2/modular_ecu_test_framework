@@ -1,0 +1,74 @@
+[
+  {
+    "test": "UDS_SessionControl",
+    "service": "DiagnosticSessionControl",
+    "success": true,
+    "response": "DiagnosticSessionControl response: 5001003201f40000"
+  },
+  {
+    "test": "UDS_ECUReset",
+    "service": "ECUReset",
+    "success": true,
+    "response": "ECUReset response: 5101"
+  },
+  {
+    "test": "UDS_SecurityAccess",
+    "service": "SecurityAccess",
+    "success": true,
+    "response": "SecurityAccess response: 67011234"
+  },
+  {
+    "test": "UDS_CommunicationControl",
+    "service": "CommunicationControl",
+    "success": true,
+    "response": "CommunicationControl response: 6800"
+  },
+  {
+    "test": "UDS_TesterPresent",
+    "service": "TesterPresent",
+    "success": true,
+    "response": "TesterPresent response: 7e00"
+  },
+  {
+    "test": "UDS_ReadDataByIdentifier",
+    "service": "ReadDataByIdentifier",
+    "success": true,
+    "response": "ReadDataByIdentifier response: 62f19056494e31323334"
+  },
+  {
+    "test": "UDS_ReadMemoryByAddress",
+    "service": "ReadMemoryByAddress",
+    "success": true,
+    "response": "ReadMemoryByAddress response: 63deadbeef"
+  },
+  {
+    "test": "UDS_WriteDataByIdentifier",
+    "service": "WriteDataByIdentifier",
+    "success": false,
+    "response": "Negative Response: 7f2e7f"
+  },
+  {
+    "test": "UDS_ClearDiagnosticInformation",
+    "service": "ClearDiagnosticInformation",
+    "success": true,
+    "response": "ClearDiagnosticInformation response: 54"
+  },
+  {
+    "test": "UDS_ReadDTCInformation",
+    "service": "ReadDTCInformation",
+    "success": true,
+    "response": "ReadDTCInformation response: 59020000"
+  },
+  {
+    "test": "UDS_InputOutputControlByIdentifier",
+    "service": "InputOutputControlByIdentifier",
+    "success": true,
+    "response": "InputOutputControlByIdentifier response: 6ff190"
+  },
+  {
+    "test": "UDS_RoutineControl",
+    "service": "RoutineControl",
+    "success": true,
+    "response": "RoutineControl response: 7101ff00"
+  }
+]
